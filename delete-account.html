@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ManitAI hesap ve ilişkili verileri silme talimatları.">
+  <title>ManitAI — Hesap Silme / Account Deletion</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090b14;
+      --panel: rgba(21, 24, 43, .88);
+      --panel-2: rgba(28, 31, 54, .72);
+      --text: #f5f6ff;
+      --muted: #b9bdd3;
+      --border: rgba(255, 255, 255, .11);
+      --accent: #8f6bff;
+      --accent-2: #4cd7ff;
+      --success: #61e6a0;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 0%, rgba(143, 107, 255, .22), transparent 33rem),
+        radial-gradient(circle at 95% 10%, rgba(76, 215, 255, .14), transparent 30rem),
+        var(--bg);
+    }
+
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+
+    .hero, section {
+      border: 1px solid var(--border);
+      background: var(--panel);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, .28);
+      backdrop-filter: blur(18px);
+    }
+
+    .hero {
+      padding: clamp(28px, 6vw, 56px);
+      border-radius: 28px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent-2);
+      font-weight: 750;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      font-size: .78rem;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 760px;
+      font-size: clamp(2rem, 6vw, 4.2rem);
+      line-height: 1.06;
+      letter-spacing: -.045em;
+    }
+
+    h2 { margin: 0 0 14px; font-size: clamp(1.25rem, 3vw, 1.65rem); }
+    h3 { margin: 24px 0 8px; font-size: 1.05rem; }
+    p { margin: 0 0 14px; }
+    .lead { margin-top: 20px; color: var(--muted); font-size: 1.05rem; max-width: 760px; }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    .pill {
+      padding: 7px 11px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--panel-2);
+    }
+
+    section {
+      margin-top: 18px;
+      padding: clamp(24px, 5vw, 38px);
+      border-radius: 22px;
+    }
+
+    ol, ul { margin: 12px 0 0; padding-left: 1.35rem; }
+    li + li { margin-top: 9px; }
+
+    .callout {
+      margin-top: 22px;
+      padding: 18px;
+      border-radius: 16px;
+      border: 1px solid rgba(97, 230, 160, .28);
+      background: rgba(97, 230, 160, .08);
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 10px;
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 14px;
+      color: #090b14;
+      background: linear-gradient(135deg, var(--accent-2), #a6f0ff);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    a { color: #9de9ff; }
+    .muted { color: var(--muted); }
+    .en { border-color: rgba(143, 107, 255, .32); }
+
+    footer {
+      padding: 28px 8px 0;
+      color: var(--muted);
+      text-align: center;
+      font-size: .9rem;
+    }
+
+    @media (max-width: 560px) {
+      main { padding-top: 20px; }
+      .hero { border-radius: 20px; }
+      section { border-radius: 18px; }
+      .button { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">ManitAI · Veri Kontrolü</p>
+      <h1>Hesabını ve ilişkili verilerini sil</h1>
+      <p class="lead">ManitAI hesabını uygulama içinden hemen silebilir veya aşağıdaki e-posta bağlantısıyla hesap silme talebi gönderebilirsin.</p>
+      <div class="meta">
+        <span class="pill">Uygulama: ManitAI</span>
+        <span class="pill">Geliştirici: Emircan Türkoğlu</span>
+        <span class="pill">Güncelleme: 26 Ağustos 2026</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Uygulama içinden hesap silme</h2>
+      <ol>
+        <li>ManitAI uygulamasını aç ve hesabına giriş yap.</li>
+        <li><strong>Profil / Ayarlar</strong> ekranını aç.</li>
+        <li><strong>Hesabımı Sil</strong> seçeneğine dokun.</li>
+        <li>Uyarıyı okuyup silme işlemini onayla.</li>
+      </ol>
+      <div class="callout"><strong>Dikkat:</strong> Hesap silme kalıcıdır. Silme tamamlandıktan sonra konuşmaların, partner verilerin ve kişisel hafıza kayıtların geri getirilemez.</div>
+    </section>
+
+    <section>
+      <h2>Web üzerinden silme talebi</h2>
+      <p>Uygulamaya erişemiyorsan kayıtlı hesabına ait e-posta adresinden bize talep gönderebilirsin. Konu satırına <strong>“ManitAI Account Deletion Request”</strong> yaz ve silinecek hesabın e-posta adresini belirt.</p>
+      <a class="button" href="mailto:54crawling1708@gmail.com?subject=ManitAI%20Account%20Deletion%20Request">Hesap silme talebi gönder</a>
+      <p class="muted" style="margin-top:14px">İletişim: <a href="mailto:54crawling1708@gmail.com">54crawling1708@gmail.com</a>. Hesap parolanı asla e-postayla gönderme. Hesap sahipliğini doğrulamak için ek bilgi isteyebiliriz.</p>
+    </section>
+
+    <section>
+      <h2>Silinen veriler</h2>
+      <ul>
+        <li>Kimlik doğrulama hesabı ve kullanıcı profili</li>
+        <li>Partner kimliği, ilişki durumu ve tercihleri</li>
+        <li>Konuşmalar, mesajlar ve konuşma özetleri</li>
+        <li>Hafıza, biyografi, canon ve yaşam bağlamı kayıtları</li>
+        <li>Bildirim tokenları, kullanıcı ayarları ve hesabınla ilişkilendirilen yüklemeler</li>
+      </ul>
+
+      <h3>Süre ve sınırlı saklama</h3>
+      <p>Uygulama içi silme işlemi onaylandığında başlatılır. E-postayla iletilen doğrulanmış talepler normalde 7 gün içinde, en geç 30 gün içinde tamamlanır. Silinen verilerin yedek kopyaları güvenlik ve felaket kurtarma sistemlerinden en geç 30 gün içinde kaldırılır.</p>
+      <p>Yasal yükümlülük, dolandırıcılığı önleme veya uyuşmazlık çözümü için zorunlu olan sınırlı kayıtlar yalnızca gerekli süre boyunca saklanabilir. Kimliği geri döndürülemeyecek biçimde anonimleştirilmiş veya toplulaştırılmış veriler hesabın silinmesinden sonra kalabilir.</p>
+    </section>
+
+    <section class="en" lang="en">
+      <p class="eyebrow">English</p>
+      <h2>Delete your ManitAI account and associated data</h2>
+      <p>In the ManitAI app, sign in and open <strong>Profile / Settings</strong>, tap <strong>Delete Account</strong>, and confirm the deletion.</p>
+      <p>If you cannot access the app, email us from the address associated with your account. Use the subject <strong>“ManitAI Account Deletion Request”</strong> and include the email address of the account you want deleted.</p>
+      <a class="button" href="mailto:54crawling1708@gmail.com?subject=ManitAI%20Account%20Deletion%20Request">Request account deletion</a>
+      <p style="margin-top:18px">Deletion includes the authentication account, profile, partner and relationship data, conversations, messages, summaries, memory and biography records, notification tokens, settings, and account-linked uploads.</p>
+      <p>Verified email requests are normally completed within 7 days and no later than 30 days. Backup copies are removed within 30 days. Limited records may be retained only when required for legal compliance, fraud prevention, or dispute resolution. Irreversibly anonymized or aggregated information may remain.</p>
+      <p class="muted">Never send your password by email.</p>
+    </section>
+
+    <footer>
+      <p>© 2026 ManitAI · Emircan Türkoğlu</p>
+      <p><a href="privacy-policy.html">Gizlilik Politikası / Privacy Policy</a></p>
+    </footer>
+  </main>
+</body>
+</html>
